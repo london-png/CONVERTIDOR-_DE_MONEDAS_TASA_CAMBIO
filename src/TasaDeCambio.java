@@ -1,5 +1,5 @@
 //una clase o record personalizado)
-public record TazaDeCambio(
+public record TasaDeCambio(
         String result,
         String documentation,
         String terms_of_use,
